@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Интерактивная кнопка</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main>
+        <section aria-labelledby="button-heading">
+            <h1 id="button-heading">Интерактивная кнопка</h1>
+            <p>Нажмите на кнопку ниже, чтобы увидеть, как она реагирует на действия пользователя.</p>
+            
+            <div class="button-container">
+                <button id="mainButton" type="button" aria-label="Счетчик кликов" aria-describedby="counter-desc">
+                    Нажми меня
+                </button>
+                <span id="clickCounter" aria-live="polite" aria-atomic="true">Кликов: 0</span>
+            </div>
+            <p id="counter-desc">Счетчик показывает количество нажатий на кнопку</p>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кнопка с функционалом</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            background-color: #f0f2f5;
+            font-family: Arial, sans-serif;
+        }
+
+        .container {
+            text-align: center;
+        }
+
+        .custom-button {
+            min-width: 120px;
+            padding: 12px 24px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: background-color 0.3s ease, transform 0.2s ease;
+        }
+
+        .custom-button:hover {
+            background-color: #45a049;
+            transform: scale(1.05);
+        }
+
+        .custom-button:focus {
+            outline: 2px solid #005fcc;
+            outline-offset: 2px;
+        }
+
+        .custom-button:active {
+            transform: scale(0.98);
+        }
+
+        @media (max-width: 480px) {
+            .custom-button {
+                width: 100%;
+                max-width: 200px;
+                padding: 14px 20px;
+                font-size: 18px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <button type="button" class="custom-button" id="myButton">
+            Нажми меня
+        </button>
+    </div>
+
+    <script>
+        document.getElementById('myButton').addEventListener('click', function() {
+            console.log('Кнопка была нажата!');
+            this.textContent = 'Нажато!';
+            setTimeout(() => {
+                this.textContent = 'Нажми меня';
+            }, 1000);
+        });
+    </script>
+</body>
+</html>

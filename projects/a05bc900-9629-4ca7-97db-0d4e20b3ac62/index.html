@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AVTOKOT Button Page</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        header, footer {
+            text-align: center;
+            padding: 1rem;
+        }
+
+        main {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 1rem;
+        }
+
+        .button {
+            background-color: #007BFF;
+            color: #FFFFFF;
+            border: none;
+            border-radius: 8px;
+            font-size: 18px;
+            padding: 12px 32px;
+            cursor: pointer;
+            min-width: 200px;
+            min-height: 50px;
+            transition: background-color 0.3s ease;
+        }
+
+        .button:hover {
+            background-color: #0056b3;
+        }
+
+        .button:focus {
+            outline: 2px solid #0056b3;
+            outline-offset: 2px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>AVTOKOT Button Page</h1>
+    </header>
+    <main>
+        <button class="button" aria-label="Нажми эту кнопку">Нажми меня</button>
+    </main>
+    <footer>
+        <p>&copy; AVTOKOT 2024</p>
+    </footer>
+    <script>
+        document.querySelector('.button').addEventListener('click', () => {
+            console.log('Кнопка нажата!');
+        });
+    </script>
+</body>
+</html>

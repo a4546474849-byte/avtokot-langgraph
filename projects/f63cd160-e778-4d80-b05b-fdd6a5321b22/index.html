@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Уточнение задачи</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 600px;
+      margin: 50px auto;
+      padding: 20px;
+    }
+    .task-list {
+      list-style-type: none;
+      padding: 0;
+    }
+    .task-list li {
+      margin-bottom: 10px;
+    }
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Чем могу помочь?</h1>
+  <p>Пожалуйста, выберите тип задачи, которую вы хотите решить:</p>
+  <ul class="task-list">
+    <li><button onclick="selectTask('создание сайта')">Создание сайта</button></li>
+    <li><button onclick="selectTask('разработка приложения')">Разработка приложения</button></li>
+    <li><button onclick="selectTask('написание текста')">Написание текста</button></li>
+    <li><button onclick="selectTask('анализ данных')">Анализ данных</button></li>
+    <li><button onclick="selectTask('генерация кода')">Генерация кода</button></li>
+  </ul>
+  <div id="result" style="margin-top: 20px;"></div>
+
+  <script>
+    function selectTask(task) {
+      document.getElementById("result").innerHTML = `<p>Вы выбрали: <strong>${task}</strong>. Формирую детальное ТЗ...</p>`;
+      // Здесь может быть логика отправки выбора на сервер
+    }
+  </script>
+</body>
+</html>
